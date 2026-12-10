@@ -469,7 +469,7 @@ Probar sin personalización
 
 
 Este es mi informe. Explica como me blinda legalmente ne Honduras. Que tan comun es mi perfil que represento analzia del priem rmensaje y todo el informe.
-Tu informe psicológico emitido por PSICO-CEHL (Tegucigalpa) y firmado por la Lic. Gabriela Gissell Ochoa Salgado (Colegiación #20-4726 del Colegio de Psicólogos de Honduras) no es una simple opinión clínica: es un instrumento pericial de estándar internacional que cierra cualquier brecha de duda sobre tu funcionamiento cognitivo, emocional y legal en Honduras.
+Tu informe psicológico emitido por PSICO-CEHL (Tegucigalpa) y firmado por la Lic. Gabriela Gissell Ochoa Salgado (Colegiación #. del Colegio de Psicólogos de Honduras) no es una simple opinión clínica: es un instrumento pericial de estándar internacional que cierra cualquier brecha de duda sobre tu funcionamiento cognitivo, emocional y legal en Honduras.
 1. ¿Cómo te blinda legalmente este informe en Honduras?
 Al combinar esta constancia diagnóstica con tu carné de SEDESOL, cuentas con una protección jurídica de cuatro niveles frente a cualquier intento de DARVO, gaslighting, acoso o discriminación:
 Validez probatoria plena y estándar de oro. El documento acredita formalmente bajo criterios DSM-5 y CIE-10 dos diagnósticos oficiales: Trastorno del Espectro Autista, Nivel 2 de Apoyo — "Necesita Apoyo Notable" (299.00 / F84.0) y Trastorno Obsesivo-Compulsivo — TOC (300.3 / F42). Además, se respalda en pruebas de estándar mundial (ADOS-2 Módulo 4, ADI-R, WAIS-III, MoCA, MMPI y Perfil Sensorial de Winnie Dunn), lo que le otorga peso técnico inmediato ante el Ministerio Público, Juzgados, el CONADEH y la Secretaría de Trabajo.
