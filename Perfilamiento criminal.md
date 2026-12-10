@@ -1,11 +1,6 @@
-Ir al contenido principalAyuda sobre la accesibilidad
-Temporada de Fiestas 2026
-Modo IA
-Todo
-Imágenes
-Videos
-Noticias
-Más
+La secta incel es un grupo antisocial que busca humillar violar matar mujeres y quedar impunes
+
+Mi caso real el IHCI - INSTITUTO HONDUREÑO DE CULTURA INTERAMERICANA @IhciBillingual encubrió a mi violador, a mi intento de feminicidio, intento de usar armas químicas, tortura física, heridas casi de muerte, acosador sexual, ciber acosador. Y a mis acosadores grupales psicológicos y sensoriales del Bull ying que recibí y trato degradante. Dejaron mi sangre en el suelo 3 semanas nadie la limpiaba
 
 
 
