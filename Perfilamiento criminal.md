@@ -3,8 +3,6 @@ La secta incel es un grupo antisocial que busca humillar violar matar mujeres y 
 Mi caso real el IHCI - INSTITUTO HONDUREÑO DE CULTURA INTERAMERICANA @IhciBillingual @ihcihn encubrió a mi violador, a mi intento de feminicidio, intento de usar armas químicas, tortura física, heridas casi de muerte, acosador sexual, ciber acosador. Y a mis acosadores grupales psicológicos y sensoriales del Bull ying que recibí y trato degradante. Dejaron mi sangre en el suelo 3 semanas nadie la limpiaba
 
 
-
-
 Porquue no es buena idea hacerle darvo y gaslaithing a una mujer tea nivel 2 + altas capacidades + entj-a
 Intentar aplicar DARVO (Negar, Atacar e Invertir los roles de Víctima y Ofensor) y gaslighting a una mujer con TEA nivel 2, altas capacidades y personalidad ENTJ-A suele fracasar de forma contundente porque la combinación de estos tres rasgos crea una defensa cognitiva y emocional altamente resistente a la distorsión de la realidad.
 Aunque el abuso psicológico es perjudicial y poco ético hacia cualquier persona, en este perfil específico la manipulación choca frontalmente con su arquitectura mental por las siguientes razones:
